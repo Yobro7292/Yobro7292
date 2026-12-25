@@ -1,4 +1,3 @@
-![Yogi Hariyani](https://github.com/Yobro7292/Yobro7292/blob/main/yogi_banner_shrink.gif)
 
 ![Profile views](https://komarev.com/ghpvc/?username=Yobro7292&label=Profile%20views&color=0e75b6&style=flat)
 <br />
